@@ -76,6 +76,7 @@ import Enter from './Enter';
 import Euro from './Euro';
 import Exclamation from './Exclamation';
 import Exit from './Exit';
+import Expand from './Expand';
 import Export from './Export';
 import Eye from './Eye';
 import EyeCrossed from './EyeCrossed';
@@ -162,6 +163,7 @@ import Send from './Send';
 import Setting from './Setting';
 import ShapeCircle from './ShapeCircle';
 import ShapeSquare from './ShapeSquare';
+import Shrink from './Shrink';
 import Shuffle from './Shuffle';
 import Smartphone from './Smartphone';
 import Sparkle from './Sparkle';
@@ -286,6 +288,7 @@ export {
   Euro as euro,
   Exclamation as exclamation,
   Exit as exit,
+  Expand as expand,
   Export as export,
   Eye as eye,
   EyeCrossed as eyeCrossed,
@@ -372,6 +375,7 @@ export {
   Setting as setting,
   ShapeCircle as shapeCircle,
   ShapeSquare as shapeSquare,
+  Shrink as shrink,
   Shuffle as shuffle,
   Smartphone as smartphone,
   Sparkle as sparkle,
